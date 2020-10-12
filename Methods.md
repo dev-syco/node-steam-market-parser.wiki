@@ -1,0 +1,40 @@
+There is 3 available methods at this moment, they can be called statically or with class instance. For examples used static calls
+
+### Getting market data
+*Get market info (itemNameId, icon, priceHistory) for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
+| Property | Type |
+| :- | :-  |  
+| Params | [MarketDataParams](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L84) | 
+| Result | [MarketItemData](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L11) | 
+  
+```typescript
+SteamMarketParser.getMarketData('Five-SeveN | Hyper Beast (Field-Tested)', {appId: 730}).then(res=> {
+    console.log(res);
+});
+```
+
+### Getting order histogram
+*Get order histogram for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
+| Property | Type |
+| :- | :-  |  
+| Params | [OrderHistogramParams](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L75) | 
+| Result | [MarketHistogramData](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L30) | 
+  
+```typescript
+SteamMarketParser.getOrderHistogram(175896289, {query: { country: 'EN', language: 'english', currency: Currency.USD}}).then(res=> {
+    console.log(res);
+});
+```
+
+### Getting actual price
+*Get actual price info for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
+| Property | Type |
+| :- | :-  |  
+| Params | [PriceOverviewParams](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L67) | 
+| Result | [MarketPriceOverview](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L17) | 
+  
+```typescript
+SteamMarketParser.getPriceOverview('Five-SeveN | Hyper Beast (Field-Tested)', {query: {appId: 730, currency: Currency.USD}}).then(res=> {
+    console.log(res);
+});
+```
