@@ -1,13 +1,13 @@
 Library can be imported by require or import
 
 ```javascript
-    const { SteamMarketParser } = require('steam-market-parser');
+const { SteamMarketParser } = require('steam-market-parser');
 ```
 
 or
 
 ```typescript
-    import SteamMarketParser from 'steam-market-parser';
+import SteamMarketParser from 'steam-market-parser';
 ```
 
 There is two was to use steam-market-parser library. First one - using class instance with your own properties (default appId 730 - CS:GO, currency USD)
