@@ -9,5 +9,7 @@ new SteamMarketParser({appId: 730, currency: Currency.USD, proxy: 'http://127.0.
 Example of static usage:
     
 ```typescript
-SteamMarketParser.getMarketData('Five-SeveN | Hyper Beast (Field-Tested)', {appId: 730, proxy: 'http://127.0.0.1:3030'});
+SteamMarketParser.getMarketData('Five-SeveN | Hyper Beast (Field-Tested)', 
+  {appId: 730, proxy: 'http://127.0.0.1:3030'}
+);
 ```
