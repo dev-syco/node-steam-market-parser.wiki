@@ -4,8 +4,8 @@ There is 3 available methods at this moment, they can be called statically or wi
 *Get market info (itemNameId, icon, priceHistory) for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
 | Property | Type |
 | :- | :-  |  
-| Params | [MarketDataParams](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L84) | 
-| Result | [MarketItemData](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L11) | 
+| Params | [MarketDataParams](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L86-L89) | 
+| Result | [MarketItemData](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L11-L15) | 
   
 ```typescript
 SteamMarketParser.getMarketData('Five-SeveN | Hyper Beast (Field-Tested)', {appId: 730}).then(res=> {
@@ -17,8 +17,8 @@ SteamMarketParser.getMarketData('Five-SeveN | Hyper Beast (Field-Tested)', {appI
 *Get order histogram for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
 | Property | Type |
 | :- | :-  |  
-| Params | [OrderHistogramParams](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L75) | 
-| Result | [MarketHistogramData](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L30) | 
+| Params | [OrderHistogramParams](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L77-L84) | 
+| Result | [MarketHistogramData](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L30-L47) | 
   
 ```typescript
 SteamMarketParser.getOrderHistogram(175896289, {query: { country: 'EN', language: 'english', currency: Currency.USD}}).then(res=> {
@@ -30,8 +30,8 @@ SteamMarketParser.getOrderHistogram(175896289, {query: { country: 'EN', language
 *Get actual price info for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
 | Property | Type |
 | :- | :-  |  
-| Params | [PriceOverviewParams](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L67) | 
-| Result | [MarketPriceOverview](https://github.com/dev-syco/node-steam-market-parser/blob/0ea4b79ac421baf19fdb4e7d5f14f0af50b4234e/src/interface.ts#L17) | 
+| Params | [PriceOverviewParams](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L69-L75) | 
+| Result | [MarketPriceOverview](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L17-L22) | 
   
 ```typescript
 SteamMarketParser.getPriceOverview('Five-SeveN | Hyper Beast (Field-Tested)', {query: {appId: 730, currency: Currency.USD}}).then(res=> {
