@@ -10,7 +10,7 @@ or
 import SteamMarketParser from 'steam-market-parser';
 ```
 
-There is two was to use steam-market-parser library. First one - using class instance with your own properties (default appId 730 - CS:GO, currency USD)
+There is two ways to use steam-market-parser library. First one - using class instance with your own properties (default appId 730 - CS:GO, currency USD)
 
 ```typescript
 import SteamMarketParser, { Currency } from 'steam-market-parser';
