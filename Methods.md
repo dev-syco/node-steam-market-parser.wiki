@@ -1,7 +1,7 @@
 There is 3 available methods at this moment, they can be called statically or with class instance. For examples used static calls
 
 ### Getting market data
-*Get market info (marketHashName, icon, priceHistory) for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
+*Get market info (itemNameId, icon, priceHistory) for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
 | Property | Type |
 | :- | :-  |  
 | Params | [MarketDataParams](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L86-L89) | 
