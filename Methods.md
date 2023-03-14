@@ -38,3 +38,16 @@ SteamMarketParser.getPriceOverview('Five-SeveN | Hyper Beast (Field-Tested)', {q
     console.log(res);
 });
 ```
+
+### Getting item listing
+*Get total offers count and offers list for a CSGO (appId 730) skin called `Five-SeveN | Hyper Beast (Field-Tested)`*  
+| Property | Type |
+| :- | :-  |  
+| Params | [ListingParams](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L103-L112) | 
+| Result | [ListingData](https://github.com/dev-syco/node-steam-market-parser/blob/abc1e35429eab0c1cf67e5a7ac2c81307ec2540d/src/interface.ts#L115-L209) | 
+  
+```typescript
+SteamMarketParser.getListing('Five-SeveN | Hyper Beast (Field-Tested)', {count: 10, start: 0}).then(res=> {
+    console.log(res);
+});
+```
