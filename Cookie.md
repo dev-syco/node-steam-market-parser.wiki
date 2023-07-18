@@ -1,7 +1,7 @@
 To use authorized methods you will need to get cookie. You can find it on https://steamcommunity.com/, its value of `steamLoginSecure`
-Or you can try to get it with code. You will need steam-session and steam-totp (for 2FA)
+Or you can try to get it with code. You will need [steam-session](https://github.com/DoctorMcKay/node-steam-session) and [steam-totp](https://github.com/DoctorMcKay/node-steam-totp) (for 2FA)
 
-```
+```typescript
 const getCookie = async ({ accountName, password, shareSecret }) => {
   return new Promise(async (res, rej) => {
     try {
