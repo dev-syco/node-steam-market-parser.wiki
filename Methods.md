@@ -53,7 +53,7 @@ SteamMarketParser.getListing('Five-SeveN | Hyper Beast (Field-Tested)', {count: 
 ```
 
 ### Getting price history
-*Get only price history with norender param (spents much less traffic than getMarketData). This is authorized method, requires cookie and itemNameId (you can get it with getMarketData). Also it have no currency param. Currency will be get from you steam account. Request should be sent from the same IP (or region) where you got the cookie or session could be dropped*  
+*Get only price history with norender param (spents much less traffic than getMarketData). This is authorized method, requires cookie and itemNameId (you can get it with getMarketData). Also it have no currency param. Currency will be get from you steam account*  
 | Property | Type |
 | :- | :-  |  
 | Params | [PriceHistoryParams](https://github.com/dev-syco/node-steam-market-parser/blob/7ae2a89723bf89de8cbdf06ee81faec038671538/src/interface.ts#L95-L101) | 
