@@ -1,4 +1,4 @@
-You can pass/set proxy as an optional property to class or pass it as a parameter for static call. Library uses [HttpProxyAgent](https://github.com/TooTallNate/node-https-proxy-agent) to support proxy. Proxy can be passed as string or HttpsProxyAgentOptions. 
+You can pass/set proxy as an optional property to class or pass it as a parameter for static call. Library uses [HttpProxyAgent](https://github.com/TooTallNate/node-https-proxy-agent) to support proxy. Proxy can be passed as string. Also it supports Socks proxy
 
 Example of dynamic usage:
 
