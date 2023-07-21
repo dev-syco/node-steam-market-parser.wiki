@@ -60,7 +60,7 @@ SteamMarketParser.getListing('Five-SeveN | Hyper Beast (Field-Tested)', {count: 
 | Result | [MarketPriceHistory](https://github.com/dev-syco/node-steam-market-parser/blob/7ae2a89723bf89de8cbdf06ee81faec038671538/src/interface.ts#L57-L62) | 
   
 ```typescript
-SteamMarketParser.getPriceHistory('175896289', {appId: 730, cookie: ''}).then(res=> {
+SteamMarketParser.getPriceHistory('175896289', {appId: 730, headers: { cookie: '' }}).then(res=> {
     console.log(res);
 });
 ```
